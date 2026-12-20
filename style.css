@@ -1,0 +1,323 @@
+/* ==============================
+   HÔTEL LUXE - FEUILLE DE STYLE
+   ============================== */
+
+/* Reset et bases */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    /* Fond : image d'hôtel + dégradé coloré pour éviter le blanc pur */
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkmWyopMBOdvyQ76c_LuvsW4bXeNU9S0ZSbdA1dAFBqw&s=10');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.bg-light {
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #1a1a2e;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 50px;
+    font-size: 1rem;
+}
+
+/* HEADER / NAVIGATION */
+header {
+    background: rgba(26, 26, 46, 0.9);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo span {
+    color: #d4af37; /* couleur or */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkmWyopMBOdvyQ76c_LuvsW4bXeNU9S0ZSbdA1dAFBqw&s=10');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+/* BOUTONS */
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #fff;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #b8961f;
+}
+
+.btn-small {
+    background: #1a1a2e;
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn-small:hover {
+    background: #d4af37;
+}
+
+/* GRILLE */
+.grid {
+    display: grid;
+    gap: 25px;
+}
+
+.cards {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.services {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* CARTES CHAMBRES / SUITES */
+.card {
+    background: #288dd4;
+    border: 1px solid #3866a3;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3 {
+    margin: 15px 0 10px 0;
+    color: #1a1a2e;
+}
+
+.card p {
+    color: #666;
+    margin: 0 0 15px 0;
+    font-size: 0.95rem;
+    padding: 0 15px;
+}
+
+.card .price {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* CARTES SERVICES NETTOYAGE */
+.service-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255,255,255,0.6);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.service-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-card h3 {
+    margin: 15px 0 10px 0;
+    color: #1a1a2e;
+}
+
+.service-card p {
+    color: #555;
+    font-size: 0.95rem;
+    padding: 0 15px 15px 15px;
+}
+
+/* FORMULAIRE CONTACT */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #1a1a2e;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #d4af37;
+}
+
+/* FOOTER */
+footer {
+    background: rgba(26, 26, 46, 0.9);
+    color: #fff;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE - MENU MOBILE */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(26, 26, 46, 0.95);
+        border-top: 1px solid rgba(255,255,255,0.2);
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin: 12px 0;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}
+@media(max-width:768PX){.section{padding: auto;}}.
